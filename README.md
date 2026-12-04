@@ -8,9 +8,9 @@ Abra o site publicado pelo GitHub Pages: https://welles-abreu.github.io/00sx_202
 
 ## Visuais
 
-- Visual 1: tipos 950, 851 e 952.
+- Visual 1: tipos 950, 951 e 952.
 - Visual 2: todos os demais tipos de alteração.
 
 As tabelas permitem buscar e ordenar registros por pedido, tipo, instrumento legal, documento, publicação, GND, suplementação e cancelamento. As somas são agrupadas por esses campos.
 
-Na fonte, os códigos 950/851/952 estão em “Tipo Alteração”; “Tipo de Crédito” contém categorias A/G/C. Campos sem valor aparecem como “—”.
+Na fonte, os códigos 950/951/952 estão em “Tipo Alteração”; “Tipo de Crédito” contém categorias A/G/C. Campos sem valor aparecem como “—”.
